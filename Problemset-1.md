@@ -14,9 +14,10 @@ in your terminal. The measure-script will run each code 10000 times and print th
 
 ## Results
 
-# Exercise 2
 ### Vector optimization
 
 ### openMP parallelization
 
 ## Conclusion
+
+# Exercise 2
