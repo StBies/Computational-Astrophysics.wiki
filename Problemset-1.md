@@ -13,6 +13,8 @@ To measure the runtime for each optimization stage, you can run the shell script
 in your terminal. The measure-script will run each code 10000 times and print the runtime it took in files, called like the executable ending with .dat as plain text.
 
 ## Results
+
+# Exercise 2
 ### Vector optimization
 
 ### openMP parallelization
